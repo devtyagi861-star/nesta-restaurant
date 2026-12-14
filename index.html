@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17231d">
+  <meta name="description" content="Nesta — Indian comfort food, thoughtfully prepared. Explore our menu and order directly on WhatsApp.">
+  <title>Nesta | Indian Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Freshly prepared, full of flavour <span>•</span> Order directly with us</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Nesta home">
+      <span class="brand-mark">N</span><span>NESTA<small>INDIAN KITCHEN</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#menu">Our menu</a><a href="#story">Our story</a><a href="#visit">Find us</a>
+      <a class="nav-order" href="#menu">Order now <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A LITTLE TASTE OF HOME</p>
+        <h1>Good food.<br><em>Good mood.</em><br>Always Nesta.</h1>
+        <p class="hero-description">Indian favourites, made with care and served with a generous helping of warmth.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#menu">Explore the menu <span>↗</span></a>
+          <a class="text-link" href="#story">A little about us <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-icon">✳</span><span>Made fresh when you order<br><small>Good things take a little time.</small></span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo" role="img" aria-label="Indian thali with curry, rice, naan and fresh accompaniments"></div>
+        <div class="photo-tag"><span>✳</span> MADE WITH HEART</div>
+        <div class="round-stamp">A TASTE<br>TO COME<br>HOME TO</div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Nesta values"><span>FRESH INGREDIENTS</span><b>✳</b><span>REAL INDIAN FLAVOUR</span><b>✳</b><span>MADE WITH HEART</span><b>✳</b><span>FRESH INGREDIENTS</span></section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> THE GOOD STUFF</p><h2>Made to be <em>loved.</em></h2></div>
+        <p>From comfort classics to something a little special — find your next favourite.</p>
+      </div>
+      <div class="category-tabs" id="categoryTabs" aria-label="Filter menu">
+        <button class="active" data-category="all">All favourites</button>
+        <button data-category="starters">Starters</button>
+        <button data-category="mains">Main course</button>
+        <button data-category="breads">Breads & rice</button>
+        <button data-category="drinks">Drinks</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="menu-footnote">Prices and availability can be edited in <code>script.js</code>. Images are illustrative menu photography.</p>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image" role="img" aria-label="Indian spices and freshly prepared food"></div>
+      <div class="story-copy">
+        <p class="eyebrow eyebrow-light"><span></span> THE NESTA WAY</p>
+        <h2>Some things<br>just feel like <em>home.</em></h2>
+        <p>At Nesta, we believe a good meal is more than what’s on the plate. It’s the aroma that brings everyone to the table, the familiar flavours you crave, and the little moments shared over one more bite.</p>
+        <p>We keep it thoughtful, fresh and full of flavour — because you deserve food that feels good.</p>
+        <a class="button button-light" href="#menu">Find your favourite <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="promise section-wrap">
+      <div class="promise-intro"><p class="eyebrow"><span></span> WHY NESTA</p><h2>Simple ingredients.<br><em>Beautifully done.</em></h2></div>
+      <div class="promise-item"><span>01</span><h3>Freshly prepared</h3><p>Made to order, with care in every step.</p></div>
+      <div class="promise-item"><span>02</span><h3>Flavour first</h3><p>Comforting Indian favourites with a little Nesta magic.</p></div>
+      <div class="promise-item"><span>03</span><h3>Easy to order</h3><p>Chat with us directly on WhatsApp to place your order.</p></div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div><p class="eyebrow eyebrow-light"><span></span> COME SAY HELLO</p><h2>Your table<br>is <em>waiting.</em></h2><p>Questions about the menu, delivery or today’s specials? We’d love to hear from you.</p><a class="button button-light" id="contactButton" href="#" target="_blank" rel="noopener">Chat with Nesta <span>↗</span></a></div>
+      <div class="visit-details"><div><small>FIND US</small><p id="addressText">Add your restaurant address in script.js</p></div><div><small>OPENING HOURS</small><p id="hoursText">Add your opening hours in script.js</p></div><div><small>CALL / WHATSAPP</small><p id="phoneText">Add your WhatsApp number in script.js</p></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand brand-footer" href="#home"><span class="brand-mark">N</span><span>NESTA<small>INDIAN KITCHEN</small></span></a><p>Made with care. Served with love.</p><span>© <span id="year"></span> Nesta</span></footer>
+  <div class="floating-order"><a id="floatingWhatsApp" href="#" target="_blank" rel="noopener" aria-label="Order on WhatsApp">Order on WhatsApp <span>↗</span></a></div>
+  <script src="script.js"></script>
+</body>
+</html>
