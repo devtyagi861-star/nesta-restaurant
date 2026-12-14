@@ -7,7 +7,7 @@
 */
 const RESTAURANT = {
   name: "Nesta",
-  whatsappNumber: "91XXXXXXXXXX", // REPLACE THIS before publishing
+  whatsappNumber: "919891564691", // REPLACE THIS before publishing
   address: "Add your restaurant address in script.js",
   hours: "Add your opening hours in script.js"
 };
